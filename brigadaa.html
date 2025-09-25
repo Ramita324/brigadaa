@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brigada A (The A-Team)</title>
+    <style>
+        body {
+            font-family: 'Impact', 'Arial Black', Gadget, sans-serif;
+            background-color: #2b2b2b;
+            color: #dcdcdc;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        .header {
+            background-color: #1a1a1a;
+            color: #ffcc00;
+            padding: 60px 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+            border-bottom: 5px solid #ff0000;
+        }
+        h1 {
+            font-size: 4em;
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+        }
+        .intro {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+            font-family: 'Arial', sans-serif;
+        }
+        .section {
+            padding: 60px 20px;
+            background-color: #383838;
+        }
+        h2 {
+            color: #ffcc00;
+            font-size: 2.5em;
+            margin-bottom: 40px;
+            text-transform: uppercase;
+        }
+        .personajes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: auto;
+        }
+        .personaje-card {
+            background-color: #4b4b4b;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.5);
+            transition: transform 0.3s ease;
+        }
+        .personaje-card:hover {
+            transform: translateY(-10px);
+        }
+        .personaje-card img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+        .card-content {
+            padding: 20px;
+        }
+        .card-content h3 {
+            color: #fff;
+            font-size: 1.8em;
+            margin: 0 0 10px;
+        }
+        .card-content p {
+            font-family: 'Arial', sans-serif;
+            font-size: 0.9em;
+            color: #ccc;
+        }
+        .footer {
+            background-color: #1a1a1a;
+            color: #999;
+            padding: 20px;
+            margin-top: 40px;
+            font-family: 'Arial', sans-serif;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <h1>Brigada A</h1>
+        <p>"Me encanta que los planes salgan bien"</p>
+    </header>
+
+    <div class="intro">
+        <p>La Brigada A es una unidad de ex-soldados de las Fuerzas Especiales de los Estados Unidos. Son mercenarios de la justicia que, tras ser incriminados por un crimen que no cometieron, se dedican a ayudar a aquellos que no pueden recurrir a la ley.</p>
+    </div>
+
+    <section class="section">
+        <h2>Los Miembros del Equipo</h2>
+        <div class="personajes-grid">
+            
+            <div class="personaje-card">
+                <img src="1.jpg" alt="Imagen de Hannibal Smith">
+                <div class="card-content">
+                    <h3>Coronel John "Hannibal" Smith</h3>
+                    <p>El líder del grupo. Un genio táctico que adora el olor de una victoria. Es el cerebro detrás de todos los planes.</p>
+                </div>
+            </div>
+
+            <div class="personaje-card">
+                <img src="2.jpg" alt="Imagen de Fénix Peck">
+                <div class="card-content">
+                    <h3>Teniente Templeton "Fénix" Peck</h3>
+                    <p>El estafador y encantador del equipo. Con su habilidad para conseguir cualquier cosa, es vital para la logística de cada misión.</p>
+                </div>
+            </div>
+
+            <div class="personaje-card">
+                <img src="3.jpg" alt="Imagen de Murdock">
+                <div class="card-content">
+                    <h3>Capitán H.M. "Loco Aullador" Murdock</h3>
+                    <p>El piloto experto del grupo. Es un personaje excéntrico y a menudo inestable, pero su locura es clave para el éxito de sus planes.</p>
+                </div>
+            </div>
+
+            <div class="personaje-card">
+                <img src="4.jpg" alt="Imagen de B.A. Baracus">
+                <div class="card-content">
+                    <h3>Sargento Bosco Albert "B.A." Baracus</h3>
+                    <p>El especialista en combate y mecánico. Fuerte, gruñón y con fobia a volar, es el músculo y la fuerza de la Brigada A.</p>
+                </div>
+            </div>
+            
+            <div class="personaje-card">
+                <img src="5.jpg" alt="Imagen de Amy Allen 'Triple A'">
+                <div class="card-content">
+                    <h3>Amy Allen "Triple A"</h3>
+                    <p>Una periodista valiente que se convierte en la primera aliada del equipo, ayudándolos en sus misiones iniciales.</p>
+                </div>
+            </div>
+
+            <div class="personaje-card">
+                <img src="6.jpg" alt="Imagen de Frankie Santana">
+                <div class="card-content">
+                    <h3>Frankie Santana</h3>
+                    <p>Un experto en efectos especiales que se une al equipo en la última temporada, aportando un toque de humor y destreza.</p>
+                </div>
+            </div>
+
+            <div class="personaje-card">
+                <img src="7.jpg" alt="Imagen del Coronel Decker">
+                <div class="card-content">
+                    <h3>Coronel Roderick Decker</h3>
+                    <p>El oficial del ejército implacable y el principal antagonista del equipo. Siempre está a punto de atraparlos, pero nunca lo logra.</p>
+                </div>
+            </div>
+
+            <div class="personaje-card">
+                <img src="8.webp" alt="Imagen del General Fulbright">
+                <div class="card-content">
+                    <h3>General Harlan "Bull" Fulbright</h3>
+                    <p>Un general retirado y mentor de Decker. Intenta capturar a la Brigada A con una obsesión personal.</p>
+                </div>
+            </div>
+
+            <div class="personaje-card">
+                <img src="9.jpg" alt="Imagen de Tawnia Baker">
+                <div class="card-content">
+                    <h3>Tawnia Baker</h3>
+                    <p>Otra reportera que se une al equipo por un tiempo, demostrando ser tan valiente y hábil como Amy.</p>
+                </div>
+            </div>
+
+            <div class="personaje-card">
+                <img src="10.jpg" alt="Imagen del General Stockwell">
+                <div class="card-content">
+                    <h3>General Stockwell</h3>
+                    <p>El misterioso jefe que obliga a la Brigada A a trabajar para el gobierno en la última temporada, a cambio de su indulto.</p>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <div class="footer">
+        <p>© 2024 Brigada A. Todos los derechos reservados.</p>
+    </div>
+
+</body>
+</html>
